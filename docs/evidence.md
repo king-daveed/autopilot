@@ -1,0 +1,143 @@
+# Testnet evidence
+
+| Date (UTC) | Ledger | Tx | What it proves |
+|---|---|---|---|
+| 2026-12-21 | 6367903 | `4db8d44a1ca87363ce33f8ad0d036eab0e8c5e8a46ed08b5409c03fa8178bc1e` | TUSDC test token minted to demo owner (test token, no value) |
+| 2026-12-21 | 6367904 | `127d0cb64e6c6614bd30d9840e5a4b0346f65282dbe473a1588ea3d42f6e94aa` | factory created vault CBQJ2XQOVIJFRNG4SLF5I3BMR5VSIHOMZIGPBWNJECE2IIXYYATZM7JT |
+| 2026-12-21 | 6367905 | `94d6a54c3483c28a2d5e936cdfde2797da1e6741aef245e0cf2fda137024fcc9` | owner deposited 100 XLM into the vault |
+| 2026-12-21 | 6367906 | `364914357b179183504034560105d64d2ad868f5e2db4a4be26ee9fa67845f35` | owner deposited 40 TUSDC (test token) into the vault |
+| 2026-12-21 | 6367907 | `bd54ec7112604c0cad08f9d5893c33a66e7190b1a4374f0750a9debf7f899199` | created DCA order #1: 10 TUSDC -> XLM every 60 s, budget 20 TUSDC |
+| 2026-12-21 | 6367935 | `e996cdcde6bbed79e97200c4f76d5e5ec7b76fda0ffaf4ed6c5b744bde0bec5f` | TUSDC test token minted to demo owner (test token, no value) |
+| 2026-12-21 | 6367936 | `e7a618044d05302d247871a005de2f4d2808caf53000d9cb914e6889be794497` | factory created vault CDAG4XZQIFHCU5XQGGMF7UYOD5SFVKFPIMYXPKUSKJATTP46BQZNUCJG |
+| 2026-12-21 | 6367937 | `9073056dd35be3347f8966c3a62be8fbacbccf6d9ac8e223757f0cf780a3ff61` | owner deposited 100 XLM into the vault |
+| 2026-12-21 | 6367938 | `63474f6a9583e98d6b182f797582b8923e6d7f14121a83ca8700e68a02135cba` | owner deposited 40 TUSDC (test token) into the vault |
+| 2026-12-21 | 6367939 | `d062cf3705be891ee4a4b00aa6551bb6be7740bddbb014c528c6e2b69272d869` | created DCA order #1: 10 TUSDC -> XLM every 60 s, budget 20 TUSDC |
+| 2026-12-21 | 6367957 | `ff065821b0113b1a9a5c1b89c888adb412929c5a3a577cdb5cdb30a127e413d5` | keeper filled DCA order #1 (10 TUSDC -> XLM) with no manual execute call |
+| 2026-12-21 | 6367958 | `93e43315960f2da5c40c3bf107fa61e46b65c3b46780af4a713aa5047cf836b2` | owner cancelled DCA order #1 |
+| 2026-12-21 | 6367959 | `74e997c8e4156aecb9c1d1f4201d94b5ed92e296a45f31be16a94a57d30b86d9` | created buy-the-dip trigger #2: buy XLM with 10 TUSDC when price7 <= 1166664 |
+| 2026-12-21 | 6367960 | `a6efdd570681ba2f4864647ce20cefb28c9f06da8812c7b6fa0552c5bb040c7e` | keeper filled buy-the-dip trigger #2 |
+| 2026-12-21 | 6367961 | `6435e1ed301e587d0ba06d0eb0d33c9717d95c881a3a9dc2e1c54d15fed86ad2` | owner withdrew 200000000 raw TUSDC from the vault |
+| 2026-12-21 | 6367962 | `68f8d81962a887a90a5db1de3423d9d15df7754856a953d0901f1b8f2c29f26c` | owner withdrew 2986155623 raw XLM from the vault |
+| 2026-12-21 | 6368405 | `6ae88c7380ac0ddf664bd830eb1277ee59194badc187a71917d92e1096f743a7` | TUSDC test token minted to demo owner (test token, no value) |
+| 2026-12-21 | 6368406 | `1d2804d03f290580cb8dd66bd9834bea213a99349f18f7a09f1b331c6529e3de` | factory created vault CBYUCMSF25BRMNPVWXMT7S6UORMLSM7S3VE7JDZIDKEUFJN4RSA2M7AT |
+| 2026-12-21 | 6368407 | `f6cdfe3b15d47286cf38b2feb950f0d5673a62147d6ce05d9a4c880fdb7f3436` | owner deposited 100 XLM into the vault |
+| 2026-12-21 | 6368408 | `922f6cd48f4df0961c72430f41340ee728e21e8b05130a60f332ac7315cabdb5` | owner deposited 40 TUSDC (test token) into the vault |
+| 2026-12-21 | 6368409 | `baa414f6f66037cecdc24431cdb88d5c47a5d09f5ebc2d65d2aab3108e5ae637` | created DCA order #1: 10 TUSDC -> XLM every 60 s, budget 20 TUSDC |
+| 2026-12-21 | 6368423 | `5969337457f7707231c2eeae422c82524b22212244c3de3cfa1c0bed3b0d06bd` | keeper filled DCA order #1 (10 TUSDC -> XLM) with no manual execute call |
+| 2026-12-21 | 6368424 | `683ea4e7fda292d0b03e5f09121dedeb93c88785bef858c3baca2a6e8e88e937` | owner cancelled DCA order #1 |
+| 2026-12-21 | 6368425 | `b6c92a274da41be85d254ca052d3312af963d5bc7e7f7fcb2f672d07f81ab855` | created buy-the-dip trigger #2: buy XLM with 10 TUSDC when price7 <= 1166103 |
+| 2026-12-21 | 6368426 | `21fc0c0bc50142d6b193969b6647d1e5ff4982f0aa08c62038d2fba50a23d6c1` | keeper filled buy-the-dip trigger #2 |
+| 2026-12-21 | 6368427 | `54ac55350f4341c5a111290ed589d47b501c539b050c44d938ae6593ab862554` | owner withdrew 200000000 raw TUSDC from the vault |
+| 2026-12-21 | 6368428 | `a0cc4981c55acb1015f28728c89be67f4929ac41b6014f8770e2836f2d777676` | owner withdrew 2789583513 raw XLM from the vault |
+| 2026-12-22 | 6380753 | `ae599c350690e8bc435a169fa68fd4c4ec7fafc00ce9c80749c269a6466f7998` | TUSDC test token minted to demo owner (test token, no value) |
+| 2026-12-22 | 6380754 | `050c88b6fc0bacd9a2fa6e98a0b1fb5b8533bc7944de663bc198c8183242f0c8` | factory created vault CDLTJITRFMU76OLZM6BEQ3LDV5OXU7QWCRRICSRPAOYCP424TGHE6FME |
+| 2026-12-22 | 6380755 | `75690ee3c3c793fa10b708bc0b8c497e9295c81c2ed678bc30dd1bd1437db648` | owner deposited 100 XLM into the vault |
+| 2026-12-22 | 6380756 | `8ca71ad3a8d142b059d09fedd7a9cb526d358385616413bfca4dcd71b4f2f174` | owner deposited 40 TUSDC (test token) into the vault |
+| 2026-12-22 | 6380757 | `a9c4ac64d6b46703b9d05bd804418b3d74f5727b10c818f79082092aba69f7c7` | created DCA order #1: 10 TUSDC -> XLM every 60 s, budget 20 TUSDC |
+| 2026-12-22 | 6380822 | `d21c570376d0cc24b8f776a563a6989376b19d3c4e4c0f67197f68eb7021a233` | TUSDC test token minted to demo owner (test token, no value) |
+| 2026-12-22 | 6380823 | `0fa7f8ff2e3c09ca13706e3f7417a4d7251834d424552029c7db67a805768ac7` | factory created vault CCJDWGKAIX3J5QW3YENOLAEXHG4A446I4WG4NHWYUDO3PTKUEQR5BSRV |
+| 2026-12-22 | 6380824 | `1bddc1d169b60d34341ea9e17b68382af374a6c92fff7abdd63cc08413696506` | owner deposited 100 XLM into the vault |
+| 2026-12-22 | 6380825 | `d8f21742d6a34a7dc7a0930b791d4fbafd6bc1e18423106f8436990da8c78308` | owner deposited 40 TUSDC (test token) into the vault |
+| 2026-12-22 | 6380826 | `29e6773d59a6711311e0a50e765c9d98e04277c8cf808281976da9f97bd15fc0` | created DCA order #1: 10 TUSDC -> XLM every 60 s, budget 20 TUSDC |
+| 2026-12-22 | 6380924 | `772085f8b84aa02be7ce5e20271d4973c70de20d8e6fd5d116cb2ab6208ee94b` | TUSDC test token minted to demo owner (test token, no value) |
+| 2026-12-22 | 6380925 | `0d4dc23531c2ded2ec60618561a85eca320527554c78b487f2d7d8e37df6c546` | factory created vault CADGU4DFINMG6GLRPJ7H73FOMON43SZOFGJ5IWIUFJPS3C2JTZKN54D7 |
+| 2026-12-22 | 6380926 | `c8e33c4f94951c50eceb65c45dc401d10299cfd9dea0716ea098dd2b58899b28` | owner deposited 100 XLM into the vault |
+| 2026-12-22 | 6380927 | `9375dab983f09221af6602f5503ad78067b1348dda8a0a9ac2f381fb291713ee` | owner deposited 40 TUSDC (test token) into the vault |
+| 2026-12-22 | 6380928 | `00a1919e24566f5e63270aa868bb356d7b2075883059b540e3be737ef96a69ff` | created DCA order #1: 10 TUSDC -> XLM every 60 s, budget 20 TUSDC |
+| 2026-12-22 | 6380954 | `9d95bfed7d7d71b55f4a93c167d5c362addd8b077ea7e491f331e99bb3908dc2` | keeper filled DCA order #1 (10 TUSDC -> XLM) with no manual execute call |
+| 2026-12-22 | 6380955 | `b0a1800b30436dd04c63a4a6763c0283c69c01417f799716b8fc5b5c9426b15b` | owner cancelled DCA order #1 |
+| 2026-12-22 | 6380956 | `4eb23f98b78f46d860b5f63b881e36d091787f40d45f23a22fc85af195db496f` | created buy-the-dip trigger #2: buy XLM with 10 TUSDC when price7 <= 1162964 |
+| 2026-12-22 | 6380959 | `3a8d18fa0480eec6e86ddbb8f79f8880b59260e9a3402ab07720841f1ca404ae` | keeper filled buy-the-dip trigger #2 |
+| 2026-12-22 | 6380960 | `0436e0e1c4c96e9ed4d75ee6cf5b369dd7729ac12aca51cd273ab188836af397` | owner withdrew 200000000 raw TUSDC from the vault |
+| 2026-12-22 | 6380961 | `aa2015e697b1702a6418cf76d0e26ac5a5137ca014b05912982aa16a22488b5f` | owner withdrew 2845280448 raw XLM from the vault |
+| 2026-12-22 | 6380964 | `aa3702629b795e4a9824aff8ea97f29dee63fc0d2fb2750aa62db78061563c4f` | TUSDC test token minted to demo owner (test token, no value) |
+| 2026-12-22 | 6380965 | `b8a13c10750633158935f8c413ff38453b36fd6b1dc9a8cc99b414ef981c1b4f` | factory created vault CCRDUVP5H5EY5K4MF36ZVNIO3FMCPJEWNLA5WPZTQHXCUZJINTM6PJTV |
+| 2026-12-22 | 6380966 | `af0573c53f8634f9a428c5be3e0ebbb863842d481ff1a0a68aa95a87bf5212b7` | owner deposited 100 XLM into the vault |
+| 2026-12-22 | 6380967 | `9735e3a6ba18995c660ccb3c3d3ce73363bc3f558c67558ee4bc70d3ceaa0918` | owner deposited 40 TUSDC (test token) into the vault |
+| 2026-12-22 | 6380968 | `5887fc03c2d549b420fea5ac841d3778991dcfb2ab1c770157adb8715b933a75` | created DCA order #1: 10 TUSDC -> XLM every 60 s, budget 20 TUSDC |
+| 2026-12-22 | 6380983 | `550a4665ae273dc36bbc9fb4d102504d758c164f46e028f6b52b02a02854b547` | keeper filled DCA order #1 (10 TUSDC -> XLM) with no manual execute call |
+| 2026-12-22 | 6380984 | `f0cf69025bd3cc897d81391ef3cbaf978fce59645559b12f73687998ff189aac` | owner cancelled DCA order #1 |
+| 2026-12-22 | 6380985 | `7c96834439d1deee9df1c9caab6db43c7db1033312ddc1dae7c6759ecf9d16c1` | created buy-the-dip trigger #2: buy XLM with 10 TUSDC when price7 <= 1165813 |
+| 2026-12-22 | 6380988 | `59008d71507180ba3293be2e236265b453642637d269fe69b1ecfe144fed9783` | keeper filled buy-the-dip trigger #2 |
+| 2026-12-22 | 6380989 | `ff311b1fe59e37652e2fae2fad0fc9227b30b89ed57c10d611772655432c422c` | owner withdrew 200000000 raw TUSDC from the vault |
+| 2026-12-22 | 6380990 | `b25f16b4b7efafdb75c93cdd86f5c4bc742c158ee637c214d2d7dd9678a750d5` | owner withdrew 2831193743 raw XLM from the vault |
+| 2026-12-22 | 6381606 | `bffb4d4f6be0447e3a9e15a33778ad935203ad90b5003ce7a9f24a9563188253` | web app + Albedo wallet (testnet, in a browser): owner signed factory created vault CCP33EWBHXMKR5XDQPN2CDIHS7BM3PBGAZSI35YQ42YSOHVCYETFRTTD |
+| 2026-12-22 | 6381616 | `41fb01c03f1a78fbb884c3825218e1771f7ff39739cc5f4ccca34393d16cec23` | web app + Albedo wallet signed: owner added the TUSDC trustline |
+| 2026-12-22 | 6381738 | `61faf1d9a47ae25ed3ab2709b094b0dc73b6839f9e014a39c2c5d2ca232cb720` | web app + Albedo wallet signed: owner deposited 50 TUSDC (test token) into the vault |
+| 2026-12-22 | 6381759 | `69f7ce1a70dc04587923d693b33cb184f8eff213eb1e65196be81ad8a1ac4808` | web app + Albedo wallet signed: owner deposited 20 XLM into the vault |
+| 2026-12-22 | 6381761 | `6fd87441c07905f507ba65f9a56110953bd64d8e845f6e23acc8955214434fc0` | web app + Albedo wallet signed: owner created DCA order #1 (10 TUSDC -> XLM, 4 runs) |
+| 2026-12-22 | 6381776 | `6e5e19424da0ec80f4ac0b576d2afab62fa7af91583f0bc510b839b4cd97e224` | web app + Albedo wallet signed: owner cancelled DCA order #1 |
+| 2026-12-22 | 6381778 | `8254d9602f47631a660c6c9d8104bc3b664646d17a8b39dcb218d4be5f36d8a3` | web app + Albedo wallet signed: owner paused the vault |
+| 2026-12-22 | 6381781 | `a6f2feff969ea380ab6ed5c344d4f648917a02f544616c3fcc94930e336cc57e` | web app + Albedo wallet signed: owner resumed the vault |
+| 2026-12-22 | 6381783 | `dff63138adfd47614cf313a4d0fc5ceffcfcf0cf57bce5aefbe530594cbd385c` | web app + Albedo wallet signed: owner withdrew all 50 TUSDC (test token) from the vault |
+| 2026-12-22 | 6381786 | `85b252a2a1b374d55033371be7eb92ebc4140bc60cd39b07fad1566c62484a4d` | web app + Albedo wallet signed: owner withdrew all 20 XLM from the vault |
+| 2026-12-22 | 6381945 | `1cbca6ce74b7ebaf19a1f2600fa1dce6fccdc1b3bb34be6fe1929f39a713548d` | web app + Albedo wallet signed: owner deposited 5 XLM into the vault (after the tx timeout and error text fixes) |
+| 2026-12-22 | 6381998 | `c06fa35038666cdd0bf5f79101501fc8c7b78cc4bd9383eefb8a15adc40f1e99` | web app + Albedo wallet signed: owner withdrew all 5 XLM from the vault (after the tx timeout and error text fixes) |
+| 2026-12-22 | 6382529 | `473e798da8c7e2bd4894e6f1acf0ca0264fffe67006c265470fd257943a1d2d3` | TUSDC test token minted to demo owner (test token, no value) |
+| 2026-12-22 | 6382530 | `17b70677aa1f65d1ff88f94ffbc2071968df0ed299e8f29e02ab350ae1257528` | factory created vault CAEBOX5GTWPSBDAPENXCVCUDNFQC7FI6W4E3DHOMSUS56ASJI7ZGSDH5 |
+| 2026-12-22 | 6382531 | `77ea6c4fa97e5987a0ea802ef5d8f5a0fe698e40fcf8b3d74a54d50805135ee9` | owner deposited 100 XLM into the vault |
+| 2026-12-22 | 6382532 | `f9e2fe094bf257cfba29f83a8af44476b74a3169f5a2cf22dd9313229b614753` | owner deposited 40 TUSDC (test token) into the vault |
+| 2026-12-22 | 6382533 | `7377124e4eb3ecb3eecd465aeb458715cf1315b20e356e0e5d2b01ba1b7ae001` | created DCA order #1: 10 TUSDC -> XLM every 60 s, budget 20 TUSDC |
+| 2026-12-22 | 6382549 | `042d81826bd576ed673f2911f66fb8e54114bcfa541f2c7e2db892a0d657557f` | keeper filled DCA order #1 (10 TUSDC -> XLM) with no manual execute call |
+| 2026-12-22 | 6382550 | `19f8d5853d125516d7fc45219c09a29ae34fb02c3806bac641f17a89d9b4ad7e` | owner cancelled DCA order #1 |
+| 2026-12-22 | 6382551 | `5c00a242ea5f54a573f0916086602579ed14ca35e0799baec94e56022c0614ee` | created buy-the-dip trigger #2: buy XLM with 10 TUSDC when price7 <= 1173697 |
+| 2026-12-22 | 6382554 | `f3c7398f6c6c97452d9d5aa8053c48bbe9431489ea0907ed7901d7ac6ea89931` | keeper filled buy-the-dip trigger #2 |
+| 2026-12-22 | 6382557 | `58a7b65d1063ad79637a0310003b461c5f4fca61d2de77e7758a9c19a1e504ca` | created limit sell trigger #3: sell 5 XLM for TUSDC when price7 >= 1061916 |
+| 2026-12-22 | 6382560 | `8ba9556e4bae0ba5ba2b1f169ad174c799a4f7409dd6a59f90fa61a39d662795` | keeper filled limit sell trigger #3 (5 XLM -> TUSDC, price7 >= 1061916) |
+| 2026-12-22 | 6382562 | `40680f6029a98d6b7c38bb698e3087ecfafd2cf62eb58f75d5ca4a508d8593c1` | created stop-loss trigger #4: sell 5 XLM for TUSDC when price7 <= 1173697 |
+| 2026-12-22 | 6382565 | `5bcfb1e049d189f45932a3abcfa6c3692c12ff5f873b82bf48cae4a1387de072` | keeper filled stop-loss trigger #4 (5 XLM -> TUSDC, price7 <= 1173697) |
+| 2026-12-22 | 6382566 | `e55003f5e90a52ccc43911899f7d47c7cc23837b19c46980e13f527f958e943b` | owner withdrew 211309500 raw TUSDC from the vault |
+| 2026-12-22 | 6382567 | `7b6b6468e80480f7142b2e0f3960fbbe480de89b77ac2d2263b7927a13f763d0` | owner withdrew 2706650771 raw XLM from the vault |
+| 2026-12-22 | 6383520 | `1aaf2c42f928f0a0bc79718852d5e12c3955c74298d3d3ca30535b83df4035aa` | TUSDC test token minted to demo owner (test token, no value) |
+| 2026-12-22 | 6383408 | `69fd65ef590710cf3d4f9cb2cb306eddbfd2ce59117d6a289f3f98dcbb7c0a9d` | security-fix redeploy: new factory wasm `d8bd34a9f0967e2012f82308c61d735da928b655c44220af0819dfba8b405c88` uploaded |
+| 2026-12-22 | 6383440 | `fc2502cb4f9035298dcfac965efc7f4b588cdcd099fa2f96a5a0379e15edc0fc` | security-fix redeploy: new vault wasm `5ff367c5bdc1a5d5126b4ddc8883a8f2f64510b2739470143d3c31e9d8ced79e` uploaded |
+| 2026-12-22 | 6383502 | `375f2466a2187b5edaeeab1e7ef469ffed4535f90beed152d6d011e581d216a0` | security-fix redeploy: new factory CBGZQSAP5OVSBDLPUOHVD3SDBPXTCDCYMEYNC6YTZI5KHPSXYVR335UQ deployed with pinned vault wasm hash, TUSDC SAC, router and oracle |
+| 2026-12-22 | 6385386 | `072ca1d99df832f466894abed42e5d31b20a9bcdd69414f803ce7aa02ff6fada` | web app + Varial wallet (testnet, in a browser): owner added the TUSDC trustline |
+| 2026-12-22 | 6385401 | `2725ef03e4d477002023710c3fc17fe2405a3b6700015c66a273056bc7e3a5fb` | web app + Varial wallet signed create_vault; testnet sponsor fee-bump paid the rent fee; new factory created vault CA4KY4OFU6WRJXM37NJJAIRDJVATVFKK5NNDBTFW32FGCNSYMNUCEINK |
+| 2026-12-22 | 6385434 | `7e1e25ce7105d323b1a395aebb854d71780dfbfffe3699ec62b3e5bea1f9698e` | web app + Varial wallet: demo-token faucet minted 500 test TUSDC to the owner wallet |
+| 2026-12-22 | 6385436 | `08010a3b979b107ce97abbcac11a48e2bdec9d62a5d87407fd914aee455a7362` | web app + Varial wallet signed: owner deposited 100 TUSDC (test token) into vault CA4KY4OFU6WRJXM37NJJAIRDJVATVFKK5NNDBTFW32FGCNSYMNUCEINK |
+| 2026-12-22 | 6385438 | `a4fe580646718b1133123f91c74c1818dc22c254c0d057ead485201246bb8aaa` | web app + Varial wallet signed: owner created DCA order #1 (10 TUSDC -> XLM per run, 4 runs) |
+| 2026-12-22 | 6385440 | `d08ce7b37b65f6300e404cd64f8c17b0feffb3e1fffd9c149901aa999897ec14` | web app + Varial wallet signed: owner cancelled DCA order #1 |
+| 2026-12-22 | 6385442 | `3b1098a086947c27ecaf8aa28e87ef4904c96e968e8debc97df646c0bdf3fa18` | web app + Varial wallet signed: owner withdrew all 100 TUSDC (test token) from the vault |
+
+Security-fix redeploy note (2026-12-22): factory `CBGZQSAP5OVSBDLPUOHVD3SDBPXTCDCYMEYNC6YTZI5KHPSXYVR335UQ` replaces `CA4J2FFNSMN5K4IZ37TWYKKWU2JYDHEGPWGKD5VGTIDZLCW6OY3UH6XO`. Vaults created before this redeploy still run the old vault code. `npm run e2e` against the new factory is still owed: at ledger 6383620, testnet's dynamic storage rent put the resource fee for one `create_vault` transaction at about 172,000 XLM, above the protocol fee limit of 429.4967295 XLM (uint32 stroops), so the transaction cannot be submitted. `npm run doctor` passes all 9 checks on the new factory, including the pinned-config check. Rerun `npm run e2e` when testnet rent fees are normal, then append its rows here. Checked again at ledger 6383814: the simulated resource fee for one `create_vault` was `188917692922` stroops (about 188,918 XLM), still above the limit. `scripts/deploy.ts` now falls back to the Stellar CLI fee bump automatically for wasm upload and factory deployment when the fee is above the uint32 limit.
+| 2026-12-23 | 6401963 | `54863c1a0a777e7c76263c649c1a6ca6a1f67c1c268f4827cd4ac6ec71b10c06` | TUSDC test token minted to demo owner (test token, no value) |
+| 2026-12-23 | 6401964 | `5a9436b33588e4f0a1dd64590cd1956e708dcd46970b3e53a7fa189793e3c2c3` | factory created vault CA3OY6Y22XJBXLND35437O2LT5EZVLUDGP6XFZHGIMRH2J4Z4YFW5MHT |
+| 2026-12-23 | 6401965 | `7d6b3258a03c1e7879ef234f0a7f0f89a519da08e849cfd3c0488b85e2ee986d` | owner deposited 100 XLM into the vault |
+| 2026-12-23 | 6401966 | `b15c66df76a1adacef4fa8df6ea31731e70dbf3e947c83c645b24b9082c80c4f` | owner deposited 40 TUSDC (test token) into the vault |
+| 2026-12-23 | 6401967 | `ec26fabd4235bf195efb7872df22c7a940aa31cff131c2f1d7bd3cfde1c402a5` | created DCA order #1: 10 TUSDC -> XLM every 60 s, budget 20 TUSDC |
+| 2026-12-23 | 6401981 | `c8712ddf0c50730304aa524bd6acb16e9ad63a05559d062447b1dfa7d16e576e` | keeper filled DCA order #1 (10 TUSDC -> XLM) with no manual execute call |
+| 2026-12-23 | 6401982 | `5e3b104f2c9a764eec26cec7b7d673e6e36076ade6d132bddcbbe3fd7980b1ea` | owner cancelled DCA order #1 |
+| 2026-12-23 | 6401983 | `daf0785199136d60003f4acaabc7cccc4aa1c359f354f355447383fdc073d4ca` | created buy-the-dip trigger #2: buy XLM with 10 TUSDC when price7 <= 1192237 |
+| 2026-12-23 | 6401985 | `c11fea411a0ab20f35f0e52bab8a293f1f94421751ff7a20d6311de83512746b` | keeper filled buy-the-dip trigger #2 |
+| 2026-12-23 | 6401987 | `25d51c8d97d36ce52ed5c0b9f36a1c259fa53c829f4dfd6a4d81f7b09f2650aa` | created limit sell trigger #3: sell 5 XLM for TUSDC when price7 >= 1078690 |
+| 2026-12-23 | 6401989 | `af012fc8cac60a1cfa8a7635170ea8ab9f2e941e1e2e733d44b3fc254f9535aa` | keeper filled limit sell trigger #3 (5 XLM -> TUSDC, price7 >= 1078690) |
+| 2026-12-23 | 6401990 | `6d89216d5720f2f8d2c5bce58af5f6a3233693bb5eb4ce69294984bafacf6c89` | created stop-loss trigger #4: sell 5 XLM for TUSDC when price7 <= 1192237 |
+| 2026-12-23 | 6401992 | `e7bd985084469382af1518c543f9eb5e321a88b6fb4a10487ec9b121b750b74d` | keeper filled stop-loss trigger #4 (5 XLM -> TUSDC, price7 <= 1192237) |
+| 2026-12-23 | 6401993 | `f5e51773962f01582a10a61f9f3df33ea34c9842ec9401e69f480340d099ba25` | owner withdrew 211488099 raw TUSDC from the vault |
+| 2026-12-23 | 6401994 | `0a733a408ba3982e544194a9838a7efe751836a0196f17e569f6f868f23f1135` | owner withdrew 2674413054 raw XLM from the vault |
+| 2026-12-23 | 6402015 | `95f2c4f31320209fa95c4cda43ad70c6c6d284167610e062f257519470e4f952` | TUSDC test token minted to demo owner (test token, no value) |
+| 2026-12-23 | 6402016 | `587c313a7f76b2bad3a189a87785639d63c93d3e49285d975499e8c2d06ee044` | factory created vault CBEPERGQ4PUIPGLZWGKE7EMWCE4PF5YBMH6J4SQSDTGQYKOT2FV6UYME |
+| 2026-12-23 | 6402017 | `fbce2b17dfcf1a6d62588a0c81de23f900b165ee2e73c572dfcfaf63c2c7ea9e` | owner deposited 100 XLM into the vault |
+| 2026-12-23 | 6402018 | `c76e6e76c74505cdde1024e6376e9c6bb7a731c145a9064062f90137a5161d7a` | owner deposited 40 TUSDC (test token) into the vault |
+| 2026-12-23 | 6402019 | `57c4fe96b1eef9ba696ff7cee2956cdf711e33e5b9235028cc21e604aaf0a67d` | created DCA order #1: 10 TUSDC -> XLM every 60 s, budget 20 TUSDC |
+| 2026-12-23 | 6402036 | `6b7de196ee61866f20e7e9afb2a910c212d6245d43902030c5885f72d1df9a09` | keeper filled DCA order #1 (10 TUSDC -> XLM) with no manual execute call |
+| 2026-12-23 | 6402037 | `7940afa72f5365ccee4c04c1c244d506fe38e00f356eb12a18068e056fd8aeca` | owner cancelled DCA order #1 |
+| 2026-12-23 | 6402038 | `b952159aaae4bdc7ab9f7da3dda108799a629701cd5a88d75c49267a81b08d3b` | created buy-the-dip trigger #2: buy XLM with 10 TUSDC when price7 <= 1187488 |
+| 2026-12-23 | 6402040 | `5ce7694efe5c774574f3561c410191b4edac6cb2957dab2e99d597194551e015` | keeper filled buy-the-dip trigger #2 |
+| 2026-12-23 | 6402043 | `8864085406a0eaeaff63c99cee536ee1e5c5ae89ea44e8ca458236567c8f99ac` | created limit sell trigger #3: sell 5 XLM for TUSDC when price7 >= 1074393 |
+| 2026-12-23 | 6402045 | `2bcdfcbc44e89c26334499a252a5039e21d70e2ca1389e99ce2c51600b17f99d` | keeper filled limit sell trigger #3 (5 XLM -> TUSDC, price7 >= 1074393) |
+| 2026-12-23 | 6402046 | `98fdea7ef3f7cf043ca7ee5ce30ebadcc86312288e11b54a662e6f948a81e9aa` | created stop-loss trigger #4: sell 5 XLM for TUSDC when price7 <= 1187488 |
+| 2026-12-23 | 6402048 | `658a5f07c811234ea548f6425e20aaa9d7348dbc8a2afeff501be7cc4d674f1c` | keeper filled stop-loss trigger #4 (5 XLM -> TUSDC, price7 <= 1187488) |
+| 2026-12-23 | 6402049 | `356f1dae17991872420a7f9d409f3ada5760b86f1ae7fa0b1b45250b0d91d89c` | owner withdrew 211442325 raw TUSDC from the vault |
+| 2026-12-23 | 6402050 | `a69d9e4e7a957c044d2a3ca474d394484741b4557ce150d088e0d1f078b948c5` | owner withdrew 2676192910 raw XLM from the vault |
+
+Full e2e rerun on the new factory (2026-12-23): testnet rent returned to normal (one `create_vault` simulated at about 0.07 XLM at ledger 6401932). `npm run e2e` passed twice in a row against factory `CBGZQSAP5OVSBDLPUOHVD3SDBPXTCDCYMEYNC6YTZI5KHPSXYVR335UQ`. Run 1 created vault `CA3OY6Y22XJBXLND35437O2LT5EZVLUDGP6XFZHGIMRH2J4Z4YFW5MHT`; run 2 created vault `CBEPERGQ4PUIPGLZWGKE7EMWCE4PF5YBMH6J4SQSDTGQYKOT2FV6UYME`. Each run filled DCA, buy-the-dip, limit sell and stop-loss by keeper, cancelled the DCA order, and withdrew all funds. The earlier "still owed" note above is resolved; its rows stay for history.
+
+Deployment config addresses (security-fix redeploy, from `deployments/testnet.json`; the factory deploy tx is the row at ledger 6383502 above): Aquarius router `CBCFTQSPDBAIZ6R6PJQKSQWKNKWH2QIV3I4J72SHWBIK3ADRRAM5A6GD`; Reflector external feed `CCYOZJCOPG34LLQQ7N24YXBM7LL62R7ONMZ3G6WZAAYPB5OYKOMJRN63`; XLM (native SAC) `CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC`; TUSDC (test token, no value) SAC `CBFJB4R6NY5BUOHNKCFDSDCTH4CZCQNKZPOHZNVINIPSQXBHYFANBHBI`; TUSDC issuer (testnet only) `GCNG6FRBXZCP6MXAYCJ6BOWHCXPSYCHVRDXEY43LHSANGBV4ZBPXUFBL`; demo pool (XLM/TUSDC) `CDJGE5DRAJ74IOKGUWVKUF3LYPBSMX7FAXPAVE3VJOSFSBHOG23LQHWB`. `deployments/testnet.json` records `deployedAtLedger` 6383506, the latest ledger when the deploy script wrote the file.
+
+Correction (2026-12-23): `scripts/deploy.ts` now records `deployedAtLedger` as the factory deploy transaction ledger, not the latest ledger at write time. `deployments/testnet.json` and `README.md` now both give `6383502`, matching the factory deploy tx row at ledger 6383502 above. The note above that says `deployments/testnet.json` records `6383506` is out of date; no proof row changed.
+
+Source match check (2026-12-24): `stellar contract verify` is not a subcommand of the pinned Stellar CLI 30.0.1 (checked with `stellar contract --help`), and `stellar contract info build` reports that no `source_repo` meta entry is stored on the contracts. The source match was checked directly instead. On-chain wasm hashes via `stellar contract info hash --network testnet`: factory `CBGZQSAP5OVSBDLPUOHVD3SDBPXTCDCYMEYNC6YTZI5KHPSXYVR335UQ` has `d8bd34a9f0967e2012f82308c61d735da928b655c44220af0819dfba8b405c88`; vault `CA3OY6Y22XJBXLND35437O2LT5EZVLUDGP6XFZHGIMRH2J4Z4YFW5MHT` and vault `CBEPERGQ4PUIPGLZWGKE7EMWCE4PF5YBMH6J4SQSDTGQYKOT2FV6UYME` have `5ff367c5bdc1a5d5126b4ddc8883a8f2f64510b2739470143d3c31e9d8ced79e`. Both wasm files were fetched from testnet with `stellar contract fetch --wasm-hash`. The repo source was built at commit `e786f8c` with Rust 1.91.0 and `STELLAR_CLI_VERSION=30.0.1` using `cargo build --target wasm32v1-none --release --locked --workspace` (the `stellar contract build` wrapper refused Rust 1.91.0 in this environment). The local wasm hashes equal the on-chain hashes, and `cmp` reports the fetched and local files identical for both contracts. Contract meta shows `rsver 1.91.0` and `rssdkver 30.0.0`. This confirms the deployed factory and vault code matches the repo source.
+
+CI strict scripts typecheck (2026-12-24): GitHub Actions run `51570258836` for commit `44a9fc7` completed with success. The `Typecheck scripts (strict)` step completed with success. Run link: https://github.com/bolabeatz/autopilot/actions/runs/51570258836. This proves the strict `tsc` check over `scripts/*.ts` passes in CI.
